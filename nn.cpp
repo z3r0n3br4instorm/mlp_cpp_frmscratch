@@ -79,7 +79,7 @@ public:
         return output_layer.toArray();
 
     }
-
+    
     void train(float* inputs, float* targets, float* outputs, int input_size, int output_size) {
         // Convert arrays to column vectors
         float** output = Matrix::fromArray(outputs, output_size);
